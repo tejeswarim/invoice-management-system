@@ -1,0 +1,26 @@
+# Compiled class files
+*.class
+
+# Package Files
+*.jar
+*.war
+*.ear
+
+# IDE files
+*.iml
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Data files
+data/
+exports/
+backups/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
